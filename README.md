@@ -7,7 +7,7 @@ These projects helped me understand how the parts of a machine learning workflow
 I developed practical skills in data preprocessing, model training, evaluation, and visualization using Python, Scikit-Learn, TensorFlow/Keras, and Google Colab. The SMS spam project brought these skills together by turning text into numerical features and using a neural network to classify messages. These projects prepare me to approach business and technology problems by defining a clear goal, establishing a baseline, testing models on unseen data, and explaining the results. I also learned to consider precision, recall, and the practical consequences of incorrect predictions alongside accuracy.<br>
 
 ## AI Statement<br>
-I worked through the projects in Google Colab and used AI where the instructor allowed it, for help with code, troubleshooting, visualizations, and written explanations.<br>
+I used generative AI to better understand course concepts and work through errors in Google Colab. It helped me interpret results, like why the SMS spam classifier could have high accuracy and still miss some spam messages. I also used it to make my charts and explanations easier to follow.<br>
 
 ## Projects completed in this course<br>
 - Project 1 Chapter 1: Machine Learning Review<br>
